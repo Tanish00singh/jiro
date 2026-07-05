@@ -1,0 +1,31 @@
+# Core FastAPI Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic-settings==2.3.4
+slowapi==0.1.9
+
+# Database & Migrations
+sqlalchemy[asyncio]==2.0.31
+asyncpg
+alembic==1.13.2
+psycopg2-binary
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.9
+
+# HTTP Client, Caching, & APIs
+httpx==0.27.0
+redis==5.0.7
+anthropic==0.30.1
+
+# Machine Learning & NLP
+scikit-learn
+nltk==3.8.1
+numpy
+joblib==1.4.2
+
+# Testing
+pytest==8.2.2
+pytest-asyncio==0.23.7

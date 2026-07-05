@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif;
+  --color-bg-main: hsl(230, 25%, 8%);
+  --color-bg-card: hsl(230, 25%, 12%);
+  --color-bg-card-hover: hsl(230, 25%, 15%);
+  --color-border-subtle: hsl(230, 20%, 20%);
+  
+  --color-brand-primary: hsl(260, 95%, 68%);
+  --color-brand-primary-glow: hsl(260, 95%, 68%, 0.15);
+  --color-brand-secondary: hsl(325, 90%, 65%);
+  --color-brand-accent: hsl(190, 90%, 55%);
+  
+  --color-text-main: hsl(210, 40%, 98%);
+  --color-text-muted: hsl(215, 20%, 70%);
+  --color-text-dark: hsl(215, 15%, 50%);
+
+  --color-status-todo: hsl(215, 20%, 70%);
+  --color-status-inprogress: hsl(200, 85%, 60%);
+  --color-status-inreview: hsl(45, 90%, 55%);
+  --color-status-done: hsl(150, 80%, 45%);
+
+  --color-priority-low: hsl(150, 70%, 40%);
+  --color-priority-medium: hsl(45, 90%, 55%);
+  --color-priority-high: hsl(20, 90%, 60%);
+  --color-priority-critical: hsl(355, 85%, 55%);
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-subtle);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-primary);
+}
+
+/* Global Styles */
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(22, 22, 34, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card {
+  background: rgba(27, 27, 43, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-brand-primary), var(--color-brand-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.45);
+  }
+}
+
+.glow-btn {
+  animation: pulseGlow 3s infinite;
+}
